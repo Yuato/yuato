@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm interested in ML, and DSA<br>I'm currently learning about PyTorch, Web Development with REACT and node.js<br>I love competitive programming! 
+I'm interested in ML, and DSA<br>I'm currently learning about PyTorch, Web Development with REACT and node.js<br>I love competitive programming! (My fav problem currently: <a>https://codeforces.com/contest/2242/problem/D</a>)
 
 
 ## 🌐 Socials:
